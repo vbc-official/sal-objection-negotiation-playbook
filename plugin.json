@@ -1,0 +1,17 @@
+{
+  "name": "sal-objection-negotiation-playbook",
+  "displayName": "Handling Price, Competitor, and Timing Objections Without Discounting (Xử lý từ chối về giá, đối thủ và thời điểm mà không cần giảm giá)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-objection-negotiation-playbook",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Handling Price, Competitor, and Timing Objections Without Discounting | Xử lý từ chối về giá, đối thủ và thời điểm mà không cần giảm giá - Trang bị cho đội bán hàng khung xử lý phản",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-objection-negotiation-playbook (Xử lý từ chối về giá, đối thủ và thời điểm mà không cần giảm giá) to my current task",
+    "Validate inputs and checklist for sal-objection-negotiation-playbook"
+  ]
+}
